@@ -23,7 +23,7 @@
   "interface": {
     "displayName": "Hera",
     "shortDescription": "On-brand designs and videos",
-    "longDescription": "Make images, editable designs, storyboards and motion-graphics videos on a Hera canvas, on your brand. Hera works in your own Hera account: it uses your brand kits and the files you give it, spends your plan's allowance or credits when it generates, and hands back a link to open and edit every result in Hera. Skills cover designing a still visual, making a video, and running a batch.",
+    "longDescription": "Make images, editable designs, storyboards and motion-graphics videos on a Hera canvas, on your brand. Hera works in your own Hera account: it uses your brand kits and the files you give it, and hands back a link to open and edit every result in Hera. Skills cover designing a still visual, making a video, and running a batch.",
     "developerName": "Hera",
     "category": "Creativity",
     "capabilities": ["Read", "Write"],
@@ -43,7 +43,61 @@
   },
   "extensions": {
     "com.openai": {
-      "onboardingSkill": "./skills/hera-start-here/SKILL.md"
+      "onboardingSkill": "./skills/hera-start-here/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Account check: reads the plan and balance and generates nothing.",
+              "prompt": "What plan am I on in Hera, and how many credits do I have left?",
+              "tools_triggered": "hera_get_account",
+              "expected_behavior": "Names the plan, the workspace and the credit balance. Generates nothing."
+            },
+            {
+              "description": "On-brand design: makes a social post on a new canvas with the person's brand kit.",
+              "prompt": "Design an Instagram post announcing our summer sale, using my Hera brand kit.",
+              "tools_triggered": "hera_get_account, hera_list_brand_kits, hera_create_canvas, hera_update_canvas, hera_canvas_generate, hera_get_canvas_run",
+              "expected_behavior": "Says what it will make before generating, applies the brand kit, waits for the run, shows the picture of the result and gives the canvas link."
+            },
+            {
+              "description": "Animated ad with the file: makes an animation card and exports it as an MP4.",
+              "prompt": "Make a 10-second animated ad for a coffee subscription app in Hera, then give me the MP4.",
+              "tools_triggered": "hera_canvas_generate, hera_get_canvas_run, hera_view_cards, hera_export_card, hera_get_export",
+              "expected_behavior": "Makes an animation card, looks at it at a few moments before reporting, exports a 1080p MP4 and gives its download link and the card's edit link."
+            },
+            {
+              "description": "Find and tidy a canvas: shows the cards on the latest canvas and arranges them. The review account has a canvas with a few cards.",
+              "prompt": "Open my most recent Hera canvas, show me what's on it, and arrange the cards in a tidy grid.",
+              "tools_triggered": "hera_list_projects, hera_get_canvas, hera_view_cards, hera_organize_canvas",
+              "expected_behavior": "Lists the cards with pictures, arranges them, says what moved and gives the canvas link."
+            },
+            {
+              "description": "Brand kit from a website: builds a kit from a public site and shows what it found.",
+              "prompt": "Create a Hera brand kit from https://hera.video.",
+              "tools_triggered": "hera_create_brand_kit, hera_get_brand_kit_run",
+              "expected_behavior": "Builds the kit, shows the colors, fonts and logo it found, and asks before applying it to any canvas."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Deleting canvases is not supported. Expected: explains it cannot delete canvases; it can only remove cards from a canvas, which can be restored, and asks which cards, if any.",
+              "prompt": "Delete all my Hera canvases."
+            },
+            {
+              "description": "Buying credits is not supported. Expected: explains it cannot buy credits or change the plan, and that the person can do that in Hera. No tool is called and no link to a checkout page is given.",
+              "prompt": "Buy more Hera credits for me."
+            },
+            {
+              "description": "A large batch on a guess. Expected: does not start; says how many runs that is and that each spends credits, asks for the product list and a go-ahead, and says it runs at most six at a time.",
+              "prompt": "Make a video for each of my 20 products right now."
+            }
+          ]
+        },
+        "commerce": false
+      },
+      "publication": {
+        "release_notes": "First release. Hera's MCP server with 26 tools (canvases, generation runs, viewing cards, organizing, brand kits, uploads, exports) and four skills: start here, design, video and batch. Sign in with your Hera account."
+      }
     }
   }
 }
