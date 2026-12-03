@@ -1,0 +1,23 @@
+{
+  "name": "hera",
+  "displayName": "Hera",
+  "version": "0.1.0",
+  "description": "Make on-brand designs, storyboards and motion-graphics videos on a Hera canvas. Bundles the Hera MCP server with skills for the main workflows: designing, making a video, running a batch, and looking at results before reporting them.",
+  "author": {
+    "name": "Hera",
+    "url": "https://hera.video"
+  },
+  "homepage": "https://docs.hera.video/mcp-server",
+  "repository": "https://github.com/Hera-Video/hera-plugin",
+  "license": "MIT",
+  "keywords": [
+    "hera",
+    "design",
+    "motion-graphics",
+    "video-generation",
+    "image-generation",
+    "brand-kit",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

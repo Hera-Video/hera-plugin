@@ -1,0 +1,49 @@
+{
+  "name": "hera",
+  "version": "0.1.0",
+  "description": "Make on-brand designs, storyboards and motion-graphics videos on a Hera canvas. Bundles the Hera MCP server with skills for the main workflows: designing, making a video, running a batch, and looking at results before reporting them.",
+  "author": {
+    "name": "Hera",
+    "url": "https://hera.video"
+  },
+  "homepage": "https://docs.hera.video/mcp-server",
+  "repository": "https://github.com/Hera-Video/hera-plugin",
+  "license": "MIT",
+  "keywords": [
+    "hera",
+    "design",
+    "motion-graphics",
+    "video-generation",
+    "image-generation",
+    "brand-kit",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Hera",
+    "shortDescription": "On-brand designs and videos",
+    "longDescription": "Make images, editable designs, storyboards and motion-graphics videos on a Hera canvas, on your brand. Hera works in your own Hera account: it uses your brand kits and the files you give it, spends your plan's allowance or credits when it generates, and hands back a link to open and edit every result in Hera. Skills cover designing a still visual, making a video, and running a batch.",
+    "developerName": "Hera",
+    "category": "Creativity",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://hera.video",
+    "supportURL": "https://docs.hera.video/mcp-server#support",
+    "privacyPolicyURL": "https://hera.video/privacy",
+    "termsOfServiceURL": "https://hera.video/terms",
+    "defaultPrompt": [
+      "Design a launch poster for my product with my Hera brand kit.",
+      "Make a 10-second animated ad for my product in Hera.",
+      "Make this design in every social size with Hera."
+    ],
+    "brandColor": "#FA4E3E",
+    "composerIcon": "./assets/logo.svg",
+    "logo": "./assets/logo.svg",
+    "logoDark": "./assets/logo-dark.svg"
+  },
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/hera-start-here/SKILL.md"
+    }
+  }
+}

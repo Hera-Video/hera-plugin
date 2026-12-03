@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hera": {
+      "type": "http",
+      "url": "https://mcp.hera.video/mcp"
+    }
+  }
+}

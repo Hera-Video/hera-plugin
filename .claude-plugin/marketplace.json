@@ -1,0 +1,32 @@
+{
+  "name": "hera",
+  "owner": {
+    "name": "Hera",
+    "url": "https://hera.video"
+  },
+  "metadata": {
+    "description": "The Hera MCP server with skills for designing, making videos and running batches on a Hera canvas.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "hera",
+      "source": "./",
+      "description": "Designs, storyboards and motion-graphics videos on a Hera canvas, with skills for the main workflows and the Hera MCP server.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Hera"
+      },
+      "homepage": "https://docs.hera.video/mcp-server",
+      "keywords": [
+        "hera",
+        "design",
+        "motion-graphics",
+        "video-generation",
+        "image-generation",
+        "brand-kit",
+        "mcp"
+      ]
+    }
+  ]
+}
