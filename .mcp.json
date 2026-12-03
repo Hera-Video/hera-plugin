@@ -2,7 +2,18 @@
   "mcpServers": {
     "hera": {
       "type": "http",
-      "url": "https://mcp.hera.video/mcp"
+      "url": "https://mcp.hera.video/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": { "mode": "cimd" },
+            "authorizationUrl": "https://app.hera.video/oauth/authorize",
+            "tokenUrl": "https://app.hera.video/api/oauth/token",
+            "registrationUrl": "https://app.hera.video/api/oauth/register"
+          }
+        }
+      }
     }
   }
 }

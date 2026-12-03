@@ -8,7 +8,7 @@ Hera is an AI canvas: it makes images, editable designs, storyboards and motion-
 
 | | |
 | --- | --- |
-| `.mcp.json` | The Hera MCP server, `https://mcp.hera.video/mcp`. You sign in with your Hera account. Claude, ChatGPT and Codex all read this file. |
+| `.mcp.json` | The Hera MCP server, `https://mcp.hera.video/mcp`. You sign in with your Hera account. Claude, ChatGPT and Codex all read this file; the `com.openai` block names the sign-in pages for ChatGPT. |
 | `skills/hera-start-here` | Where every task starts: the connection, the order of steps, the money rules, your files, brand kits. |
 | `skills/hera-design` | A still visual: the brief, variations, looking at the result, fixing it, the file. |
 | `skills/hera-video` | A motion-graphics video: storyboard, animation, changes, the MP4. |
