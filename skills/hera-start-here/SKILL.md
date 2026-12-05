@@ -9,7 +9,7 @@ Hera makes things on a **canvas**. Everything it makes is a **card**: an image, 
 
 ## 1. Check that Hera is connected
 
-Call `hera_get_account`. It returns the plan, the active workspace and `credits`: what is left to spend in the account every tool bills, the active workspace's or the person's own without one. `api_credits_usd` is a deprecated balance from the old prepaid API wallet; ignore it unless the person asks.
+Call `hera_get_account`. It returns the plan, the active workspace and `credits`: what is left to spend in the account every tool bills, the active workspace's or the person's own without one.
 
 If no `hera_` tools are available, or the call says the connection is not authorized, stop and tell the person how to connect, then wait:
 
