@@ -35,7 +35,7 @@ Installing the plugin does not sign anyone in. Do not try to work around a missi
 3. A canvas: `hera_create_canvas`, or one of theirs from `hera_list_projects`. Read an existing canvas with `hera_get_canvas` before building on it.
 4. Their own files, if any: see "Their files" below.
 5. Generate: `hera_canvas_generate`. It returns a `run_id` at once.
-6. Follow the run: `hera_get_canvas_run`. It waits for the run (30 seconds per call by default), so call it again right away until `done` is true. Do not sleep between calls. Give up after 10 minutes and give the person the `canvas_url`.
+6. Follow the run: `hera_get_canvas_run`. It waits for the run (30 seconds per call by default), so call it again right away until `done` is true. Do not sleep between calls. Give up after 10 minutes (2 hours for a run with `ai_clips`) and give the person the `canvas_url`.
 7. Look at the result. When the run has ended, the result carries a picture of the cards it made, as lettered tiles; `cards[].tile` says which card each tile is. Check the picture against what was asked before you say anything is done. An animation is one frame there: call `hera_view_cards` with its card alone to see it at several moments.
 8. Fix what is wrong by sending the change with the run's `chat_id` and the card in `references`.
 9. Hand back the `canvas_url`, or a card's `edit_url`. The person can open them as they are: do not change a canvas's sharing unless they ask for a link anyone can open. Export a file only when the person asks for one.

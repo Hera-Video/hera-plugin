@@ -60,7 +60,7 @@ Six of your runs can be in progress at once, across all canvases. A seventh call
 
 ## 4. Follow every run
 
-Call `hera_get_canvas_run` for each `run_id`. Each call waits for its run (30 seconds by default), so call them together, and call again for the ones whose `done` is still false. Give up on a run after 10 minutes.
+Call `hera_get_canvas_run` for each `run_id`. Each call waits for its run (30 seconds by default), so call them together, and call again for the ones whose `done` is still false. Give up on a run after 10 minutes (2 hours for a run with `ai_clips`).
 
 For each finished run:
 

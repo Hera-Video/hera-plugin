@@ -49,6 +49,7 @@ Leave the length and the format to the settings.
 - `aspect_ratio`: `16:9` for web and YouTube, `9:16` for Reels, Shorts and TikTok, `1:1` or `4:5` for feeds.
 - `animation.duration_seconds`: 1 to 120. Leave it out to let Hera pick a length. It sets the length of a new animation only; an edit keeps the card's own length.
 - `animation.audio`: `{ "music": true, "voiceover": false }`, on paid plans. Leave it out and audio is added only when the prompt asks for it.
+- `animation.ai_clips`: `true` asks Hera for new AI video clips of real things (a product, a person, a hand) in the animation. It adds at least one where it can, and may publish without one when every attempt fails or there is no time left. Leaving it out makes no new clips; an edit keeps the clips the animation already has. The setting is in the tool's schema only for accounts that have AI video. Each clip takes minutes and costs credits, and the run can take up to 2 hours, so keep following it past 10 minutes. Turn it on only when the person asks for AI video or for real things that move like film, and tell them it costs more.
 - `effort`: `fast`, `balance` or `smart`. Use `smart` for the version the person will publish.
 - `variant_count`: each variant is a whole video. Ask before making more than one or two.
 
@@ -81,7 +82,7 @@ To bring a design or an image to motion, name it in `references` and say how it 
 
 ## 6. Follow the run and check
 
-Call `hera_get_canvas_run`. It waits for the run (30 seconds per call by default), so call it again at once until `done` is true. An animation usually takes 1 to 10 minutes. Give up after 10 minutes and give the person the `canvas_url`; the run goes on, and still counts toward the six runs you can have in progress, until it ends or you stop it with `hera_cancel_canvas_run`.
+Call `hera_get_canvas_run`. It waits for the run (30 seconds per call by default), so call it again at once until `done` is true. An animation usually takes 1 to 10 minutes. Give up after 10 minutes (2 hours for a run with `ai_clips`) and give the person the `canvas_url`; the run goes on, and still counts toward the six runs you can have in progress, until it ends or you stop it with `hera_cancel_canvas_run`.
 
 When it has ended:
 
