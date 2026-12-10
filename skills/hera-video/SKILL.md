@@ -49,7 +49,7 @@ Leave the length and the format to the settings.
 - `aspect_ratio`: `16:9` for web and YouTube, `9:16` for Reels, Shorts and TikTok, `1:1` or `4:5` for feeds.
 - `animation.duration_seconds`: 1 to 120. Leave it out to let Hera pick a length. It sets the length of a new animation only; an edit keeps the card's own length.
 - `animation.audio`: `{ "music": true, "voiceover": false }`, on paid plans. Leave it out and audio is added only when the prompt asks for it.
-- `animation.ai_clips`: `true` asks Hera for new AI video clips of real things (a product, a person, a hand) in the animation. It adds clips where real things can move, and may make none when nothing suits a clip, every attempt fails or there is no time left. Leaving it out makes no new clips; an edit keeps the clips the animation already has. The setting is in the tool's schema only for accounts that have AI video. Each clip takes minutes and costs credits, and the run can take up to 2 hours, so keep following it past 10 minutes. Turn it on only when the person asks for AI video or for real things that move like film, and tell them it costs more.
+- `animation.ai_clips`: `true` asks Hera for new AI video clips of real things (a product, a person, a hand, liquid, fabric) placed in the animation. Use it when the video needs real footage, not only motion graphics. It adds clips where real things can move, and may make none when nothing suits a clip, every attempt fails or there is no time left. Leaving it out makes no new clips; an edit keeps the clips the animation already has. It is for paid plans: `ai_clips.available` in `hera_get_account` says whether this account has it. Each clip takes minutes and costs credits for each second of clip (`ai_clips.credits_per_second` in `hera_get_account`), and the run can take up to 2 hours, so keep following it past 10 minutes. Offer it to the person when real footage would help, and tell them the cost. Turn it on only when they agree; never turn it on by yourself.
 - `effort`: `fast`, `balance` or `smart`. Use `smart` for the version the person will publish.
 - `variant_count`: each variant is a whole video. Ask before making more than one or two.
 
@@ -79,6 +79,8 @@ To bring a design or an image to motion, name it in `references` and say how it 
   "settings": { "type": "animation", "animation": { "duration_seconds": 8 } }
 }
 ```
+
+If the person wants real things to move in it (a product in use, a hand, liquid, fabric), offer AI Clips (`animation.ai_clips`, see step 3) and ask before you turn it on.
 
 ## 6. Follow the run and check
 

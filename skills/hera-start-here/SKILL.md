@@ -9,7 +9,7 @@ Hera makes things on a **canvas**. Everything it makes is a **card**: an image, 
 
 ## 1. Check that Hera is connected
 
-Call `hera_get_account`. It returns the plan, the active workspace and `credits`: what is left to spend in the account every tool bills, the active workspace's or the person's own without one.
+Call `hera_get_account`. It returns the plan, the active workspace and `credits`: what is left to spend in the account every tool bills, the active workspace's or the person's own without one. Its `ai_clips` says whether the account can add AI video clips of real things to an animation, and what they cost.
 
 If no `hera_` tools are available, or the call says the connection is not authorized, stop and tell the person how to connect, then wait:
 
@@ -50,6 +50,7 @@ Generating spends the person's credits.
 - On an `insufficient_credits` error, stop and tell the person. Sending the request again fails the same way.
 - A failed run says what to do in `run.error`. Send the same request again once at most.
 - If a call to `hera_canvas_generate` times out, send it again unchanged, right away: while the run it started is in progress, that run comes back with `deduplicated: true` and nothing is made twice. If you only find out later, read `hera_get_canvas` first and see whether the run is there.
+- AI Clips (`animation.ai_clips`) costs credits for each second of clip. Offer it when real footage would help, and turn it on only when the person agrees.
 - Exporting is free except a 4K export and an export with a map, which cost 10 credits each.
 
 ## 5. A run that "succeeded" may not have done the job
