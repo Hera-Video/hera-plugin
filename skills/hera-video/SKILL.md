@@ -65,7 +65,7 @@ For a video with several scenes, agree the scenes as stills before animating. St
 }
 ```
 
-The scenes land together in a storyboard section (1 to 7 scenes). Show the person, change scenes in the same chat until they agree, then ask for the animation in the same chat: `type: "animation"`, the same `chat_id`, and the storyboard's scene cards in `references`, in order.
+The scenes land together in a storyboard section (1 to 20 scenes). Show the person, change scenes in the same chat until they agree, then ask for the animation in the same chat: `type: "animation"`, the same `chat_id`, and the storyboard's scene cards in `references`, in order.
 
 ## 5. Animate something that exists
 
