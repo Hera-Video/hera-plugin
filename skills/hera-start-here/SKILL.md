@@ -1,6 +1,6 @@
 ---
 name: hera-start-here
-description: The entry point for any work in Hera, an AI canvas that makes images, editable designs, storyboards and motion-graphics videos. Use it first whenever the person mentions Hera, wants a design, poster, social post, ad, storyboard, animation or video made, wants to use their brand kit, or wants files of theirs used in one. It checks the connection, sets the order of steps and the money rules, and points to the skill for the job. It does not generate anything on its own.
+description: The entry point for any work in Hera, an AI canvas that makes images, editable designs, storyboards and motion-graphics videos. Use it first whenever the person mentions Hera, wants a design, poster, social post, ad, storyboard, animation or video made, wants a Hera template remixed, wants to use their brand kit, or wants files of theirs used in one. It checks the connection, sets the order of steps and the money rules, and points to the skill for the job. It does not generate anything on its own.
 ---
 
 # Start here
@@ -20,12 +20,15 @@ If no `hera_` tools are available, or the call says the connection is not author
 
 Installing the plugin does not sign anyone in. Do not try to work around a missing connection.
 
+This holds for Hera's templates above all. A template is remixed only on a Hera canvas, through `hera_add_template`. Never rebuild one from its preview video, its page on Hera or a download, by hand or with local tools such as Remotion: say that Hera must be connected, and wait.
+
 ## 2. Pick the skill for the job
 
 | The person wants | Use |
 | --- | --- |
 | A design, poster, social post, ad, or an image | `hera-design` |
 | An animation or a video, or a storyboard for one | `hera-video` |
+| A Hera template remixed for their brand or product | `hera-video` |
 | Many things at once: a set of sizes, a campaign, variations of several ideas | `hera-batch` |
 
 ## 3. The order of steps

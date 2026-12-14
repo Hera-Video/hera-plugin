@@ -1,6 +1,6 @@
 ---
 name: hera-video
-description: Make a motion-graphics video in Hera, such as an animated ad, product launch clip, explainer, social video or logo animation, or bring a design to motion, with a storyboard first when it has several scenes. Use when the person asks for a video, an animation, motion graphics, a reel, or to animate a design or image they have. Covers the brief, duration and format, storyboards, checking the result, changing it and exporting the MP4. Do not use for still designs (use hera-design) or for many separate videos at once (use hera-batch).
+description: Make a motion-graphics video in Hera, such as an animated ad, product launch clip, explainer, social video or logo animation, or bring a design to motion, with a storyboard first when it has several scenes. Use when the person asks for a video, an animation, motion graphics, a reel, a Hera template remixed, or to animate a design or image they have. Covers the brief, duration and format, storyboards, checking the result, changing it and exporting the MP4. Do not use for still designs (use hera-design) or for many separate videos at once (use hera-batch).
 ---
 
 # Make a video in Hera
@@ -81,6 +81,12 @@ To bring a design or an image to motion, name it in `references` and say how it 
 ```
 
 If the person wants real things to move in it (a product in use, a hand, liquid, fabric), offer AI Clips (`animation.ai_clips`, see step 3) and ask before you turn it on.
+
+### A Hera template
+
+A template is a film made by the Hera team, named by its key (for example "masyda"). Put it on the canvas with `hera_add_template`, then call `hera_canvas_generate` with the card it returns in `references` and the person's brief as the prompt: their brand, product and copy in the template's motion.
+
+Only Hera has the template itself. Without Hera's tools, stop and say how to connect, as `hera-start-here` says; never rebuild the film from its preview.
 
 ## 6. Follow the run and check
 
