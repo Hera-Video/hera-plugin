@@ -7,7 +7,7 @@ description: Make a motion-graphics video in Hera, such as an animated ad, produ
 
 Read `hera-start-here` first if you have not: it covers the connection, the money rules, uploads and brand kits.
 
-In Hera a video is an **animation card** on a canvas. `hera_create_video` and `hera_get_video` are deprecated: do not use them for new work.
+In Hera a video is an **animation card** on a canvas.
 
 ## The rules
 
@@ -136,4 +136,3 @@ The default is an MP4 at 1080p and 30 fps. Pass `format`, `resolution` or `fps` 
 - **Saying the motion is good.** You saw stills.
 - **Exporting every draft.** Renders take minutes. Export the version the person approved.
 - **Asking for a new length on an edit.** An edit keeps the card's length. For a different length, make a new animation.
-- **Using `hera_create_video`.** It is deprecated and makes a video outside the canvas.
