@@ -85,7 +85,7 @@ Sending the same prompt again is a re-roll, not a fix. If the same defect surviv
 
 - Group what is worth keeping: `hera_organize_canvas` with `sections: [{ "name": "Finals", "add_card_ids": [...] }]`, and `rename_cards` for clear names.
 - Remove what the person turned down with `hera_remove_cards`, after saying which. It can be undone with `hera_restore_cards`.
-- Give the person the `canvas_url`, and each design's `edit_url` so they can change it themselves. They can open both as they are; leave the canvas's sharing alone unless they ask for a link anyone can open.
+- Give the person the `canvas_url` with every new generation, and each design's `edit_url` so they can change it themselves; when they are changing one design, its `edit_url` is the link to give. They can open both as they are; leave the canvas's sharing alone unless they ask for a link anyone can open.
 - When they ask for the file: `hera_export_card`. An image comes back at once; a design is rendered to a full-size PNG, which can take up to a minute. Give them the `download_url`.
 
 ## What goes wrong

@@ -123,7 +123,7 @@ Then check `actions` in the run's result to confirm the edit landed, and look at
    - `status: "rendering"` with an `export_id`: a render was started. Go to step 2.
    - `status: "ready"` with a `download_url`: the card's current version was already exported with these settings. Skip to step 3.
 2. `hera_get_export` with the same `canvas_id` and `card_id`, and that `export_id`. It waits for the render, so call it again while `done` is false. A render takes 1 to 5 minutes; give up after 15. The link is not at the top of this result: it is the `download_url` of the entry in `exports` whose `export_id` is yours, once that entry's `status` is `ready`.
-3. Give the person that `download_url` (it expires after 24 hours; a later `hera_get_export` returns a fresh one) and the `canvas_url`.
+3. Give the person that `download_url` (it expires after 24 hours; a later `hera_get_export` returns a fresh one).
 
 The default is an MP4 at 1080p and 30 fps. Pass `format`, `resolution` or `fps` only when the person asks for something else. WebM, GIF, ProRes, other resolutions and 60 fps depend on their plan, a 4K export costs 10 credits, and the free plan adds a watermark.
 

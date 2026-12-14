@@ -1,6 +1,6 @@
 {
   "name": "hera",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Make on-brand designs, storyboards and motion-graphics videos on a Hera canvas. Bundles the Hera MCP server with skills for the main workflows: designing, making a video, running a batch, and looking at results before reporting them.",
   "author": {
     "name": "Hera",

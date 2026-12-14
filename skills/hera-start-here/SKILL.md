@@ -5,7 +5,7 @@ description: The entry point for any work in Hera, an AI canvas that makes image
 
 # Start here
 
-Hera makes things on a **canvas**. Everything it makes is a **card**: an image, a design (editable in Hera's editor), a storyboard scene, an animation (a motion-graphics video) or a note. You ask for work with `hera_canvas_generate`, follow the run with `hera_get_canvas_run`, and hand the person a link.
+Hera makes things on a **canvas**. Everything it makes is a **card**: an image, a design (editable in Hera's editor), a storyboard scene, an animation (a motion-graphics video) or a note. You ask for work with `hera_canvas_generate`, follow the run with `hera_get_canvas_run`, and tell the person what it made.
 
 ## 1. Check that Hera is connected
 
@@ -42,7 +42,7 @@ This holds for Hera's templates above all. A template is remixed only on a Hera 
 6. Follow the run: `hera_get_canvas_run`. It waits for the run (30 seconds per call by default), so call it again right away until `done` is true. Do not sleep between calls. Give up after 10 minutes (2 hours for a run with `ai_clips`) and give the person the `canvas_url`.
 7. Look at the result. When the run has ended, the result carries a picture of the cards it made, as lettered tiles; `cards[].tile` says which card each tile is. Check the picture against what was asked before you say anything is done. An animation is one frame there: call `hera_view_cards` with its card alone to see it at several moments.
 8. Fix what is wrong by sending the change with the run's `chat_id` and the card in `references`.
-9. Hand back the `canvas_url`, or a card's `edit_url`. The person can open them as they are: do not change a canvas's sharing unless they ask for a link anyone can open. Export a file only when the person asks for one.
+9. Give the `canvas_url` with every new generation's result, and when you create a canvas, but not after other tools (organizing, viewing, exporting). When the person is changing one card, give that card's `edit_url` instead, since a canvas can hold many cards (images have none, so give the `canvas_url` for those); also give a card's `edit_url` when they want to open that card. The person can open both as they are: do not change a canvas's sharing unless they ask for a link anyone can open. Export a file only when the person asks for one.
 
 Many results have a `next` field that says what to do now. When there is one, read it.
 
