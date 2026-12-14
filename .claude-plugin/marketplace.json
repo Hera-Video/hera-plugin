@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "The Hera MCP server with skills for designing, making videos and running batches on a Hera canvas.",
-    "version": "0.1.1"
+    "version": "0.1.2"
   },
   "plugins": [
     {
       "name": "hera",
       "source": "./",
       "description": "Designs, storyboards and motion-graphics videos on a Hera canvas, with skills for the main workflows and the Hera MCP server.",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "author": {
         "name": "Hera"
       },

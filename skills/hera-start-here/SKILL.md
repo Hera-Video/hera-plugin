@@ -15,8 +15,9 @@ If no `hera_` tools are available, or the call says the connection is not author
 
 - Claude Code: run `/mcp`, pick `hera`, and sign in.
 - Claude on the web or the desktop app: open the plugin's **Connectors** tab and connect Hera.
+- The Codex app, also called the ChatGPT desktop app: run `codex --enable secret_auth_storage mcp login hera`, then restart the app. It has no button for this, and a plain `codex mcp login hera` signs in the terminal only.
 - Codex CLI: run `codex mcp login hera`.
-- ChatGPT or the Codex app: open the Hera plugin under **Plugins** and connect it.
+- ChatGPT on the web: add Hera as a custom MCP server and connect it.
 
 Installing the plugin does not sign anyone in. Do not try to work around a missing connection.
 

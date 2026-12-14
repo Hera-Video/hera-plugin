@@ -56,10 +56,12 @@ Add the plugin under **Customize > Plugins**, then open its **Connectors** tab a
 ```
 codex plugin marketplace add Hera-Video/hera-plugin
 codex plugin add hera@hera
-codex mcp login hera
+codex --enable secret_auth_storage mcp login hera
 ```
 
-The last command opens Hera's sign-in page. `codex plugin list` then shows `hera@hera` as installed, and `codex mcp list` shows `hera` with `OAuth`.
+The last command opens Hera's sign-in page; restart Codex afterwards. `codex plugin list` then shows `hera@hera` as installed, and `codex --enable secret_auth_storage mcp list` shows `hera` with `OAuth`.
+
+The Codex app, also called the ChatGPT desktop app, keeps sign-ins in the macOS keychain, which `--enable secret_auth_storage` selects. A plain `codex mcp login hera` signs in only the Codex CLI in your terminal; the app then shows Hera as not signed in.
 
 To try the plugin from a checkout, give the first command the folder instead: `codex plugin marketplace add ./plugins/hera`.
 
@@ -67,7 +69,7 @@ To try the plugin from a checkout, give the first command the folder instead: `c
 
 Until Hera is in the ChatGPT plugin directory there are two ways in:
 
-- **ChatGPT desktop app.** It reads the marketplaces Codex has. Run `codex plugin marketplace add` as above, restart the app, open **Plugins**, choose the Hera source, install Hera and connect it. A workspace admin can then share it with the workspace: **Plugins > Personal**, the plugin's menu, **Publish**.
+- **ChatGPT desktop app.** It is the Codex app: install and sign in as in [Install in Codex](#install-in-codex), then restart it. A workspace admin can then share it with the workspace: **Plugins > Personal**, the plugin's menu, **Publish**.
 - **ChatGPT on the web.** Add Hera as a custom MCP server, as the [docs page](https://docs.hera.video/mcp-server) says. That brings the tools and the server's own rules, without the skills.
 
 ## Support
