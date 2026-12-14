@@ -67,10 +67,9 @@ To try the plugin from a checkout, give the first command the folder instead: `c
 
 ## Install in ChatGPT
 
-Until Hera is in the ChatGPT plugin directory there are two ways in:
+Open [Hera in ChatGPT's plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6b11eafc89c081918c57e6d9423ec47f), add it, and sign in to Hera when asked.
 
-- **ChatGPT desktop app.** It is the Codex app: install and sign in as in [Install in Codex](#install-in-codex), then restart it. A workspace admin can then share it with the workspace: **Plugins > Personal**, the plugin's menu, **Publish**.
-- **ChatGPT on the web.** Add Hera as a custom MCP server, as the [docs page](https://docs.hera.video/mcp-server) says. That brings the tools and the server's own rules, without the skills.
+The ChatGPT desktop app is the Codex app: you can also install and sign in there as in [Install in Codex](#install-in-codex), then restart it.
 
 ## Support
 
