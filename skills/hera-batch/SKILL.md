@@ -1,6 +1,6 @@
 ---
 name: hera-batch
-description: Make many things in Hera at once and keep track of them, such as one design in several sizes, a campaign set, a visual for each product in a list, or several different ideas to compare. Use when the person asks for more than two or three separate items, a set, a series, a batch, one for each of something, or every size of something. Covers confirming the count, sending the requests together, the limit of six runs at a time, following every run, and reporting the set. Do not use for several versions of one idea (that is variant_count in hera-design) or for a single item.
+description: Make many things in Hera at once and keep track of them, such as one design in several sizes, a campaign set, a visual for each product in a list, or several different ideas to compare. Use when the person asks for more than two or three separate items, a set, a series, a batch, one for each of something, or every size of something. Covers confirming the count, sending the requests together, the limit on runs at a time, following every run, and reporting the set. Do not use for several versions of one idea (that is variant_count in hera-design) or for a single item.
 ---
 
 # Run a batch in Hera
@@ -43,7 +43,7 @@ One canvas for the set. Apply the brand kit with `hera_update_canvas`, and add t
 
 ## 3. Send the requests together
 
-Send up to **6** calls to `hera_canvas_generate` in one turn, each without `chat_id`, each with its own prompt and the same settings:
+Send as many calls to `hera_canvas_generate` in one turn as your limit on runs at once allows (the number in its description; six for most accounts), each without `chat_id`, each with its own prompt and the same settings:
 
 ```json
 {
@@ -56,7 +56,7 @@ Send up to **6** calls to `hera_canvas_generate` in one turn, each without `chat
 
 Keep a table as the calls return: item, `run_id`, `chat_id`. It is your record of the batch: `hera_get_canvas` lists only the 10 most recent runs, with long requests cut short.
 
-Six of your runs can be in progress at once, across all canvases. A seventh call is refused with `rate_limited`: **nothing was started**, and the error lists the runs in progress. For more than six items, send six, follow them to the end, then send the next six. A run you stopped following is still in progress and still holds its place until it ends; stop it with `hera_cancel_canvas_run` if its result is no longer wanted.
+That limit counts your runs in progress across all canvases. A call past it is refused with `rate_limited`: **nothing was started**, and the error lists the runs in progress. For more items than the limit, send that many, follow them to the end, then send the next batch. A run you stopped following is still in progress and still holds its place until it ends; stop it with `hera_cancel_canvas_run` if its result is no longer wanted.
 
 ## 4. Follow every run
 

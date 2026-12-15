@@ -90,7 +90,7 @@ Only Hera has the template itself. Without Hera's tools, stop and say how to con
 
 ## 6. Follow the run and check
 
-Call `hera_get_canvas_run`. It waits for the run (30 seconds per call by default), so call it again at once until `done` is true. An animation usually takes 1 to 10 minutes. Give up after 10 minutes (2 hours for a run with `ai_clips`) and give the person the `canvas_url`; the run goes on, and still counts toward the six runs you can have in progress, until it ends or you stop it with `hera_cancel_canvas_run`.
+Call `hera_get_canvas_run`. It waits for the run (30 seconds per call by default), so call it again at once until `done` is true. An animation usually takes 1 to 10 minutes. Give up after 10 minutes (2 hours for a run with `ai_clips`) and give the person the `canvas_url`; the run goes on, and still counts toward your limit of runs in progress, until it ends or you stop it with `hera_cancel_canvas_run`.
 
 When it has ended:
 
