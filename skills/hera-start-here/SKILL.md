@@ -54,7 +54,7 @@ Generating spends the person's credits.
 - On an `insufficient_credits` error, stop and tell the person. Sending the request again fails the same way.
 - A failed run says what to do in `run.error`. Send the same request again once at most.
 - If a call to `hera_canvas_generate` times out, send it again unchanged, right away: while the run it started is in progress, that run comes back with `deduplicated: true` and nothing is made twice. If you only find out later, read `hera_get_canvas` first and see whether the run is there.
-- AI Clips (`animation.ai_clips`) costs credits for each second of clip. Offer it when real footage would help, and turn it on only when the person agrees.
+- AI Clips (`animation.ai_clips`) costs credits for each second of clip. Offer it when real footage would help, and turn it on only when the person agrees. On a paid plan, a remix of a Hera template whose film has clips (`ai_clips_by_default` on its card) gets them by default: tell the person the cost first, and send `{type: "animation", animation: {ai_clips: false}}` if they don't want them.
 - Exporting is free except a 4K export and an export with a map, which cost 10 credits each.
 
 ## 5. A run that "succeeded" may not have done the job
