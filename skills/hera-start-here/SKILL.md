@@ -72,7 +72,7 @@ Read `reply` and `actions` in `hera_get_canvas_run`, not only `status`.
 A file reaches Hera through `hera_create_upload`. Never put a file's bytes in a tool call.
 
 - A public URL: pass `url`. It comes back ready.
-- A file on the person's machine, when you can run commands there: pass `file_name` and `local_path`, run the `curl_command` that comes back for each file, then call `hera_complete_upload`.
+- A file on the person's machine, when you can run commands there: pass `file_name` and `local_path`, run the `curl_command` that comes back for each file, then call `hera_complete_upload`. A failed command prints the upload page link: give it to the person and wait for them, never go on without the file.
 - A file you cannot reach: give the person `upload_page_url`, and call `hera_complete_upload` when they say they are done.
 
 One call takes up to 10 files. For more, make several calls and run all the commands of a call in one shell command.
