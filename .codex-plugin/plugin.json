@@ -1,6 +1,6 @@
 {
   "name": "hera",
-  "version": "0.1.3",
+  "version": "1.0.0",
   "description": "Make on-brand designs, storyboards and motion-graphics videos on a Hera canvas. Bundles the Hera MCP server with skills for the main workflows: designing, making a video, running a batch, and looking at results before reporting them.",
   "author": {
     "name": "Hera",
@@ -96,7 +96,7 @@
         "commerce": false
       },
       "publication": {
-        "release_notes": "First release. Hera's MCP server with 26 tools (canvases, generation runs, viewing cards, organizing, brand kits, uploads, exports) and four skills: start here, design, video and batch. Sign in with your Hera account."
+        "release_notes": "Folders: list, create, rename and move canvases between folders. Open any Hera link (canvas, design or shared page) and work with what it points to. Results show in the chat as one panel of tiles that open in Hera (hera_show_results). Videos can use AI video clips of real things, on paid plans. A guide tool and skill pages explain each workflow. Video projects are now reached through their links: the separate create-video and get-video tools are gone, and canvas animations replace them. Clearer upload and batch guidance in the skills."
       }
     }
   }
