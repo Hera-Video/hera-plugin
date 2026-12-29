@@ -39,7 +39,7 @@ This holds for Hera's templates above all. A template is remixed only on a Hera 
 3. A canvas: `hera_create_canvas`, or one of theirs from `hera_list_projects`. Read an existing canvas with `hera_get_canvas` before building on it.
 4. Their own files, if any: see "Their files" below.
 5. Generate: `hera_canvas_generate`. It returns a `run_id` at once.
-6. Follow the run: `hera_get_canvas_run`. It waits for the run (30 seconds per call by default), so call it again right away until `done` is true. Do not sleep between calls. Give up after 10 minutes (2 hours for a run with `ai_clips`) and give the person the `canvas_url`.
+6. Follow the run: `hera_get_canvas_run`. It waits for the run (30 seconds per call by default), so call it again right away until `done` is true. Do not sleep between calls. Give up only after 30 minutes from its start (2 hours for a run with `ai_clips` or effort `ultra`) and give the person the `canvas_url`.
 7. Look at the result. When the run has ended, the result carries a picture of the cards it made, as lettered tiles; `cards[].tile` says which card each tile is. Check the picture against what was asked before you say anything is done. An animation is one frame there: call `hera_view_cards` with its card alone to see it at several moments.
 8. Fix what is wrong by sending the change with the run's `chat_id` and the card in `references`.
 9. Show the person the results. Once every run you started for the request has ended, call `hera_show_results` once with all their `run_id`s: apps that support it show the cards in the chat as tiles that open in Hera. Calling it per run, or while checking, puts one panel per call in the chat. Skip this step if you don't have the tool.
